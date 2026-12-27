@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technology | Aneura Labs</title>
+<meta name="description" content="Inside FYBRE, a wearable sensor that measures the electrical properties of muscle tissue.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Technology | Aneura Labs">
+<meta property="og:description" content="Inside FYBRE, a wearable sensor that measures the electrical properties of muscle tissue.">
+<meta property="og:image" content="https://aneuralabs.com/assets/fybre.jpg?v=3">
+<link rel="icon" href="assets/favicon.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+<link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20">
+<script type="module" src="js/device.js?v=16"></script>
+<script type="module" src="js/site.js?v=4"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a href="/" aria-label="Aneura Labs home"><img src="assets/aneura-labs.png?v=2" width="718" height="180" alt="Aneura Labs"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/technology" aria-current="page">Technology</a>
+    <a href="/why">Why</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="teardown" aria-label="Inside FYBRE">
+  <div class="stage">
+    <div>
+      <div class="chapters">
+        <div class="chapter on"><h1>FYBRE</h1><p class="lede">A wearable sensor that measures the electrical properties of muscle tissue.</p></div>
+        <div class="chapter"><h2>Enclosure</h2><p class="lede">A thin, flexible material that fits on different parts of the body.</p></div>
+        <div class="chapter"><h2>Battery</h2><p class="lede">A rechargeable battery powers the device.</p></div>
+        <div class="chapter"><h2>Electronics</h2><p class="lede">The electronics process signals from the body, track movement and send the data wirelessly.</p></div>
+        <div class="chapter"><h2>Electrode interface</h2><p class="lede">A soft layer sits against the skin and picks up electrical signals.</p></div>
+      </div>
+      <div class="parts" role="group" aria-label="Parts of FYBRE">
+        <button type="button">Overview</button>
+        <button type="button">Enclosure</button>
+        <button type="button">Battery</button>
+        <button type="button">Electronics</button>
+        <button type="button">Electrode interface</button>
+      </div>
+    </div>
+    <div class="view"><div class="device" role="img" aria-label="FYBRE in four layers: enclosure, battery, electronics and electrode interface">
+      <img src="assets/fybre-enclosure.webp?v=3" alt=""><img src="assets/fybre-battery.webp?v=3" alt=""><img src="assets/fybre-electronics.webp?v=3" alt=""><img src="assets/fybre-electrodes.webp?v=3" alt="">
+    </div><p class="caption">Concept visualization</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="split">
+    <h2>Physiological measurements</h2>
+    <p class="lede">FYBRE shows physical therapists how muscle and tissue respond to exercise.</p>
+  </div>
+  <div class="plots">
+    <figure>
+      <h3>Load response</h3>
+      <div class="plot" data-plot="load" data-label="Physiological response against load. The injured side falls sooner than the healthy side.">
+        <div class="ylabel">Physiological response</div>
+        <span class="key" style="right:0;top:12%">Healthy</span><span class="key injured" style="right:0;top:88%">Injured</span>
+      </div>
+      <div class="xlabel">Load</div>
+    </figure>
+    <figure>
+      <h3>Tissue fatigue</h3>
+      <div class="plot" data-plot="fatigue" data-label="Tissue fatigue over repetitions. The injured side rises faster and higher than the healthy side.">
+        <div class="ylabel">Fatigue</div>
+        <span class="key" style="right:0;top:57%">Healthy</span><span class="key injured" style="right:0;top:9%">Injured</span>
+      </div>
+      <div class="xlabel">Repetitions</div>
+    </figure>
+    <figure>
+      <h3>Abnormal activation</h3>
+      <div class="plot" data-plot="activation" data-label="Muscle activation over five repetitions. The healthy side is even. The injured side is weaker, late and uneven.">
+        <div class="ylabel">Muscle activation</div>
+        <span class="key" style="right:0;top:0">Healthy</span><span class="key injured" style="right:92px;top:0">Injured</span>
+      </div>
+      <div class="xlabel">Time</div>
+    </figure>
+  </div>
+</section>
+
+</main>
+<footer><span>© 2026 Aneura Labs, Inc.</span><span>krishna [at] aneuralabs [dot] com</span></footer>
+</body>
+</html>
